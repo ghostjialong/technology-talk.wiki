@@ -33,3 +33,8 @@ logrotate 在 /etc/cron.daily/ 目录 创建了 logrotate脚本, 这个是logrot
 2) 配置 logrotate 配置
 
 ![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/51577630206_.pic.jpg)
+
+3) 重新加载crond 服务
+systemctl restart crond
+
+It works!
