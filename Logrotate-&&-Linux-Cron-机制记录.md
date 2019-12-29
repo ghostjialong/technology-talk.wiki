@@ -25,3 +25,7 @@ run-parts 指令 指定了/etc/cron.hourly 这个目录所有的脚本都会按�
 # 2. 回到logrotate 的问题
 查看logrotate 安装后 cron 配置 干了什么：
 logrotate 在 /etc/cron.daily/ 目录 创建了 logrotate脚本, 这个是logrotate 的具体执行命令脚本， 即实际工作去切割日志， 但是此时corontab 任务并没有加载这个按天执行的脚本目录， 所有是不会执行具体日志切割的。
+
+所以正确的做法是：
+1） 在 /etc/cron.d 目录创建按天执行的脚本：
+![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/41577628303_.pic.jpg)
