@@ -12,3 +12,7 @@ crontb 文件示例：
 /etc/cron.d/ 下：
 
 ![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/21577627077_.pic.jpg)
+
+配置示例：
+
+![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/31577627284_.pic.jpg)
