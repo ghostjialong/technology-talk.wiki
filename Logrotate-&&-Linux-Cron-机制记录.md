@@ -32,4 +32,4 @@ logrotate 在 /etc/cron.daily/ 目录 创建了 logrotate脚本, 这个是logrot
 
 2) 配置 logrotate 配置
 
-![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/41577628303_.pic.jpg)
+![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/51577630206_.pic.jpg)
