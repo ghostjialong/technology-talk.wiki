@@ -8,3 +8,7 @@ crond 服务 包含cron 进程（linux 定时守护进程）+ crontab（定时�
 
 crontb 文件示例：
 ![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/11577626220_.pic_hd.jpg)
+
+/etc/cron.d/ 下：
+
+![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/21577627077_.pic.jpg)
