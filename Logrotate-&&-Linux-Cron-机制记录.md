@@ -6,3 +6,5 @@ crond 服务 包含cron 进程（linux 定时守护进程）+ crontab（定时�
 
 默认配置加载路径/etc/cron.d/ 下所有的配置 及 /etc/crontab 文件
 
+crontb 文件示例：
+![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/11577626220_.pic_hd.jpg)
