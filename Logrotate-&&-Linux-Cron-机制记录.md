@@ -23,3 +23,5 @@ run-parts 指令 指定了/etc/cron.hourly 这个目录所有的脚本都会按�
 同样的配置也可以 在/etc/crontab 下
 
 # 2. 回到logrotate 的问题
+查看logrotate 安装后 cron 配置 干了什么：
+logrotate 在 /etc/cron.daily/ 目录 创建了 logrotate脚本, 这个是logrotate 的具体执行命令脚本， 即实际工作去切割日志
