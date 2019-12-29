@@ -29,3 +29,7 @@ logrotate 在 /etc/cron.daily/ 目录 创建了 logrotate脚本, 这个是logrot
 所以正确的做法是：
 1） 在 /etc/cron.d 目录创建按天执行的脚本：
 ![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/41577628303_.pic.jpg)
+
+2) 配置 logrotate 配置
+
+![](https://raw.githubusercontent.com/wiki/ghostjialong/technology-talk/images/41577628303_.pic.jpg)
