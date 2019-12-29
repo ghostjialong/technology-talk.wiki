@@ -1,6 +1,6 @@
 # **背景： 生产环境环境 logrotate 日志切割cron 任务不正常**
 
-1. Linux cron 机制总结：
+# 1. Linux cron 机制总结：
 [Linux cron 原理说明](https://www.cnblogs.com/geogre123/p/11189080.html)
 crond 服务 包含cron 进程（linux 定时守护进程）+ crontab（定时任务配置文件）
 
@@ -21,3 +21,5 @@ run-parts 指令 指定了/etc/cron.hourly 这个目录所有的脚本都会按�
 同样的， linux 存在/etc/cron.daily /etc/cron.weekly 等文件夹， 分别对应每天 每周的任务， 但是要搞明白， 文件夹的名字并不重要， 具体的执行周期全部是通过cron 命令配置的
 
 同样的配置也可以 在/etc/crontab 下
+
+# 2. 回到logrotate 的问题
