@@ -19,3 +19,5 @@ crontb 文件示例：
 
 run-parts 指令 指定了/etc/cron.hourly 这个目录所有的脚本都会按指定的时间执行， 比如 10 * * * *， 则会在每小时的第10分钟执行
 同样的， linux 存在/etc/cron.daily /etc/cron.weekly 等文件夹， 分别对应每天 每周的任务， 但是要搞明白， 文件夹的名字并不重要， 具体的执行周期全部是通过cron 命令配置的
+
+同样的配置也可以 在/etc/crontab 下
